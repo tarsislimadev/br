@@ -1,0 +1,25 @@
+#!/usr/var/env node
+
+const br = {
+  banks: require('./banks.js'),
+  ceps: require('./ceps.js'),
+}
+
+const run = async (app, args = []) => {
+  if (!br[app]) {
+    console.error(`App "${app}" not found`)
+    return
+  }
+
+  if (args.length == 0) {
+    const list = await br[app].getAll()
+    console.table(list)
+    return
+  }
+
+  const item = await br[app].getOne(...args)
+  console.log(item)
+}
+
+const [app, ...args] = process.argv.slice(2)
+run(app, args)
