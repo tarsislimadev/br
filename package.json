@@ -1,0 +1,17 @@
+{
+  "name": "@tarsislimadev/br",
+  "version": "0.1.0",
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tarsislimadev/br.git"
+  },
+  "license": "MIT",
+  "bin": {
+    "br": "./bin/br"
+  },
+  "bugs": {
+    "url": "https://github.com/tarsislimadev/br/issues"
+  },
+  "homepage": "https://github.com/tarsislimadev/br#readme"
+}
